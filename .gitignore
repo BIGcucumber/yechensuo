@@ -1,0 +1,44 @@
+# ==== Ren'Py 自动生成 ====
+game/cache/
+game/saves/
+game/bytecode.rpyb
+*.rpyc
+*.rpyb
+*.rpa
+
+# ==== 打包输出 ====
+build/
+tmp/
+*.zip
+*.tar.gz
+
+# ==== IDE / 编辑器 ====
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.project
+.classpath
+
+# ==== 系统文件 ====
+.DS_Store
+Thumbs.db
+desktop.ini
+*.bak
+
+# ==== 大文件源（用 Git LFS） ====
+# 这些文件用 Git LFS 跟踪，本地存在但要单独处理
+# *.psd
+# *.ai
+# *.flac
+# source/**/*.png
+
+# ==== 测试输出 ====
+*.log
+test_output/
+
+# ==== 18+ 补丁专属（绝对不能进本体仓库） ====
+**/r18_*/
+**/*_r18.*
+r18_enabled.flag
